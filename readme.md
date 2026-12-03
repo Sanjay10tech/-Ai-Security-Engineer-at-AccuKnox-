@@ -12,7 +12,8 @@
 
 The five students averaged 80 marks. Each bar shows one student’s score, and the dashed orange line marks the average.
 
-<img width="621" height="240" alt="Screenshot 2026-12-02 225014" src="https://github.com/user-attachments/assets/1c9d3e5c-8692-4a27-acf2-d8b5795a9d3b" />
+<img width="593" height="259" alt="Screenshot 2026-12-02 231105" src="https://github.com/user-attachments/assets/96fba039-9e3e-46d6-a797-f7d2027bff58" />
+
 
 
 
